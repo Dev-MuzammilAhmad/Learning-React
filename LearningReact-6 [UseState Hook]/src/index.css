@@ -1,0 +1,12 @@
+
+.counter{
+    width: fit-content;
+    height: fit-content;
+    margin: 10px;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    background-color: rgb(91, 103, 103);
+    color: aliceblue;
+    border-radius: 5px;
+}

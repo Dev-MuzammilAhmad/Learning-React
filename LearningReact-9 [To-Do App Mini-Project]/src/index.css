@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page Centering */
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: #f3f4f6;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main Container */
+.container {
+  width: 400px;
+  background: #ffffff;
+  margin-top: 50px;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.container h1 {
+  font-size: 26px;
+  font-weight: 800;
+  text-align: center;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e5e7eb;
+  color: #111827;
+}
+
+/* Input Form */
+form {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  font-size: large;
+}
+
+form input {
+  padding: 8px 10px;
+  width: 80%;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+form input:focus {
+  border-color: #10b981;
+}
+
+/* Add Button */
+form button {
+  width: 20%;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+form button:hover {
+  background-color: #059669;
+}
+
+/* Todo Item Container */
+.todoItem {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Todo Text */
+.todoItem p {
+  width: 80%;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Delete Button */
+.todoItem button {
+  width: 20%;
+  padding: 6px 0;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.25s ease;
+}
+
+.todoItem button:hover {
+  background-color: #dc2626;
+}

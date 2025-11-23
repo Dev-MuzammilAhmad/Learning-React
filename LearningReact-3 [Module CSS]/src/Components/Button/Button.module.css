@@ -1,0 +1,10 @@
+.btn {
+  background-color: green;
+  color: white;
+  font-size: larger;
+  font-weight: bolder;
+  margin-top: 10px;
+  margin-left: 45%;
+  padding: 10px;
+  border-radius: 5px;
+}
