@@ -1,0 +1,67 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size:xx-large;
+  font-weight: bolder;
+  background-color: white;
+  color: black;
+}
+.navbar{
+  display:flex ;
+  justify-content: space-between;
+  align-items: center;
+  background-color: brown;
+  color: white;
+  padding: 10px;
+}
+.navbar div{
+  display: flex;
+  gap: 20px;
+  font-size: large;
+  font-weight: bold;
+  color: white;
+}
+.navbar a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+
+.footer {
+  position: fixed;   /* Fixes it to the viewport */
+  bottom: 0;         /* Sticks it to the bottom */
+  left: 0;           /* Aligns it to the left edge */
+  width: 100%;       /* Spans the full width */
+  
+  height: 50px;      /* Set specific height */
+  background-color: #333; /* Dark background */
+  color: white;
+  display: flex;
+  justify-content: center; /* Centers text horizontally */
+  align-items: center;     /* Centers text vertically */
+}
+.nav2{
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+  font-size: large;
+  font-weight: bold;
+  
+}
+.nav2 a{
+  color: black;
+  font-size: large;
+  font-weight: bold;
+}
